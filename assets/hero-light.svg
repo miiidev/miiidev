@@ -3,24 +3,20 @@
     <pattern id="dot-grid-light" width="20" height="20" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#CBD5E1" opacity="0.55"/>
     </pattern>
-
     <radialGradient id="ambient-glow-light" cx="82%" cy="18%" r="55%">
       <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.12">
         <animate attributeName="stop-opacity" values="0.08;0.16;0.08" dur="7s" repeatCount="indefinite"/>
       </stop>
       <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
     </radialGradient>
-
     <linearGradient id="top-beam-light" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#2563EB" stop-opacity="0"/>
       <stop offset="50%" stop-color="#2563EB" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
     </linearGradient>
-
     <clipPath id="hero-clip-light">
       <rect x="0.5" y="0.5" width="879" height="203" rx="16"/>
     </clipPath>
-
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
@@ -29,77 +25,52 @@
       .title { font-size: 34px; font-weight: 700; fill: #0F172A; letter-spacing: -0.8px; }
       .subtitle { font-size: 15px; font-weight: 400; fill: #475569; }
       .chip-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 500; fill: #334155; }
-      .fade-up {
-        opacity: 0;
-        animation: fadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-      }
-      @keyframes fadeUp {
-        from { opacity: 0; transform: translateY(8px); }
-        to { opacity: 1; transform: translateY(0); }
-      }
-      .pulse-ring {
-        transform-box: fill-box;
-        transform-origin: center;
-        animation: pulseRing 2.4s cubic-bezier(0.24, 0, 0.38, 1) infinite;
-      }
-      @keyframes pulseRing {
-        0% { transform: scale(1); opacity: 0.75; }
-        70%, 100% { transform: scale(2.6); opacity: 0; }
-      }
+      .fade-up { opacity: 0; animation: fadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+      @keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+      .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulseRing 2.4s cubic-bezier(0.24, 0, 0.38, 1) infinite; }
+      @keyframes pulseRing { 0% { transform: scale(1); opacity: 0.75; } 70%, 100% { transform: scale(2.6); opacity: 0; } }
     </style>
   </defs>
 
   <g clip-path="url(#hero-clip-light)">
-    <!-- Base card -->
     <rect x="0.5" y="0.5" width="879" height="203" rx="16" fill="#F8FAFC"/>
-    <!-- Subtle dot grid -->
     <rect x="0" y="0" width="880" height="204" fill="url(#dot-grid-light)"/>
-    <!-- Ambient breathing glow -->
     <rect x="0" y="0" width="880" height="204" fill="url(#ambient-glow-light)"/>
-
-    <!-- Subtle moving top light beam -->
     <rect x="-260" y="0.5" width="260" height="1.5" fill="url(#top-beam-light)">
       <animate attributeName="x" from="-260" to="1140" dur="6.5s" repeatCount="indefinite"/>
     </rect>
   </g>
-
-  <!-- Outer hairline border -->
   <rect x="0.5" y="0.5" width="879" height="203" rx="16" fill="none" stroke="#E2E8F0" stroke-width="1"/>
 
-  <!-- Top Row: Handle + Live Status Pill -->
   <g class="fade-up" style="animation-delay: 0.05s">
     <rect x="32" y="24" width="84" height="24" rx="7" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
     <text x="74" y="40" text-anchor="middle" class="mono handle">@miiidev</text>
   </g>
 
-  <g class="fade-up" style="animation-delay: 0.1s">
+  <g class="fade-up" style="animation-delay: 0.10s">
     <rect x="624.3" y="24" width="227.7" height="24" rx="12" fill="#DCFCE7" stroke="#BBF7D0" stroke-width="1"/>
     <circle cx="639.3" cy="36" r="3.5" fill="#16A34A" class="pulse-ring"/>
     <circle cx="639.3" cy="36" r="3.5" fill="#16A34A"/>
     <text x="650.3" y="40" class="sans status">Active · Building win-scene</text>
   </g>
 
-  <!-- Main Heading -->
   <g class="fade-up" style="animation-delay: 0.14s">
     <text x="32" y="98" class="sans title">Ahmad Syahmi</text>
   </g>
-
-  <g class="fade-up" style="animation-delay: 0.2s">
+  <g class="fade-up" style="animation-delay: 0.20s">
     <text x="32" y="125" class="sans subtitle">CS Student (IIUM) · AI/ML &amp; Full-Stack Builder</text>
   </g>
-
-  <!-- Metadata Chips -->
   
-      <g class="fade-up" style="animation-delay: 0.28s">
-        <rect x="32" y="148" width="128" height="28" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
-        <text x="44" y="166" class="chip-text">AI/ML &amp; PyTorch</text>
-      </g>
-      <g class="fade-up" style="animation-delay: 0.36s">
-        <rect x="170" y="148" width="203" height="28" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
-        <text x="182" y="166" class="chip-text">TypeScript · Rust · Python</text>
-      </g>
-      <g class="fade-up" style="animation-delay: 0.44s">
-        <rect x="383" y="148" width="134" height="28" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
-        <text x="395" y="166" class="chip-text">Kuala Lumpur, MY</text>
-      </g>
+  <g class="fade-up" style="animation-delay: 0.28s">
+    <rect x="32" y="148" width="128" height="28" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="44" y="166" class="chip-text">AI/ML &amp; PyTorch</text>
+  </g>
+  <g class="fade-up" style="animation-delay: 0.36s">
+    <rect x="170" y="148" width="203" height="28" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="182" y="166" class="chip-text">TypeScript · Rust · Python</text>
+  </g>
+  <g class="fade-up" style="animation-delay: 0.44s">
+    <rect x="383" y="148" width="134" height="28" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="395" y="166" class="chip-text">Kuala Lumpur, MY</text>
+  </g>
 </svg>

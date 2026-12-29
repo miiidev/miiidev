@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 34" width="880" height="34" role="heading" aria-label="CONNECT">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .num { font-size: 11px; font-weight: 700; fill: #2563EB; letter-spacing: 1px; }
+      .slash { font-size: 11px; font-weight: 600; fill: #64748B; }
+      .label { font-size: 11.5px; font-weight: 700; fill: #475569; letter-spacing: 1.2px; }
+      .right { font-size: 11px; font-weight: 500; fill: #64748B; }
+      .rule { stroke-dasharray: 880; stroke-dashoffset: 880; animation: drawRule 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+      @keyframes drawRule { to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+  <text x="4" y="21" class="mono"><tspan class="num">04</tspan><tspan class="slash">  /  </tspan><tspan class="label">CONNECT</tspan></text>
+  <line x1="130" y1="17" x2="803" y2="17" stroke="#E2E8F0" stroke-width="1" class="rule"/>
+  <text x="876" y="21" text-anchor="end" class="mono right">SAY HELLO</text>
+</svg>

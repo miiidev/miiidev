@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 72" width="880" height="72" role="img" aria-label="ShmortGuac/neko-moodle">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .repo { font-size: 14px; font-weight: 700; fill: #F0F6FC; }
+      .desc { font-size: 12.5px; font-weight: 400; fill: #8B949E; }
+      .meta { font-size: 11.5px; font-weight: 500; fill: #8B949E; }
+      .star-txt { font-size: 11.5px; font-weight: 600; fill: #F0F6FC; }
+      .arrow { font-size: 14px; font-weight: 600; fill: #6E7681; }
+      .row-in { opacity: 0; animation: rowIn 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.16s forwards; }
+      @keyframes rowIn { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: translateX(0); } }
+    </style>
+  </defs>
+
+  <g class="row-in">
+    <rect x="0.5" y="0.5" width="879" height="71" rx="12" fill="#11161F" stroke="#232B38" stroke-width="1"/>
+    <!-- Left accent pill bar -->
+    <rect x="10" y="16" width="3.5" height="40" rx="1.75" fill="#F1E05A" opacity="0.85">
+      <animate attributeName="opacity" values="0.55;1;0.55" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Repo name & description -->
+    <text x="28" y="30" class="sans repo">ShmortGuac/neko-moodle</text>
+    <text x="28" y="51" class="sans desc">NEKO is a Moodle Client for desktops with supports for themes and customizability.</text>
+
+    <!-- Right metadata pills -->
+    <g transform="translate(640, 24)">
+      <rect x="0" y="0" width="108" height="24" rx="7" fill="#161D28" stroke="#263040" stroke-width="1"/>
+      <circle cx="14" cy="12" r="3.5" fill="#F1E05A"/>
+      <text x="24" y="16" class="mono meta">JavaScript</text>
+    </g>
+
+    <g transform="translate(758, 24)">
+      <rect x="0" y="0" width="76" height="24" rx="7" fill="#161D28" stroke="#263040" stroke-width="1"/>
+      <path d="M13 7.2l1.45 2.94 3.25.47-2.35 2.29.55 3.23L13 14.6l-2.9 1.53.55-3.23-2.35-2.29 3.25-.47z" fill="#E3B341"/>
+      <text x="26" y="16" class="mono star-txt">7</text>
+    </g>
+
+    <text x="860" y="41" text-anchor="end" class="sans arrow">↗</text>
+  </g>
+</svg>

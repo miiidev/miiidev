@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 148" width="432" height="148" role="img" aria-label="synqronize">
+  <defs>
+    <radialGradient id="proj-glow-dark-3" cx="92%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#F1E05A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#F1E05A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="proj-beam-dark-3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F1E05A" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F1E05A" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#F1E05A" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="proj-clip-dark-3">
+      <rect x="0.5" y="0.5" width="431" height="147" rx="14"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .name { font-size: 16px; font-weight: 700; fill: #F0F6FC; letter-spacing: -0.2px; }
+      .desc { font-size: 12.5px; font-weight: 400; fill: #8B949E; }
+      .meta { font-size: 11.5px; font-weight: 500; fill: #8B949E; }
+      .star-txt { font-size: 11.5px; font-weight: 600; fill: #F0F6FC; }
+      .arrow { font-size: 14px; font-weight: 600; fill: #6E7681; }
+      .card-in { opacity: 0; animation: cardIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.32s forwards; }
+      @keyframes cardIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+  </defs>
+
+  <g class="card-in">
+    <g clip-path="url(#proj-clip-dark-3)">
+      <rect x="0.5" y="0.5" width="431" height="147" rx="14" fill="#11161F"/>
+      <rect x="0" y="0" width="432" height="148" fill="url(#proj-glow-dark-3)"/>
+      <rect x="-150" y="0.5" width="150" height="1.5" fill="url(#proj-beam-dark-3)">
+        <animate attributeName="x" from="-150" to="582" dur="8.7s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <rect x="0.5" y="0.5" width="431" height="147" rx="14" fill="none" stroke="#232B38" stroke-width="1"/>
+
+    <!-- Repo icon + Name + External arrow -->
+    <g transform="translate(22, 22)">
+      <rect x="0" y="0" width="22" height="22" rx="6" fill="#161D28" stroke="#263040" stroke-width="1"/>
+      <circle cx="11" cy="11" r="4" fill="#F1E05A"/>
+      <text x="32" y="16" class="sans name">synqronize</text>
+    </g>
+    <text x="410" y="38" text-anchor="end" class="sans arrow">↗</text>
+
+    <!-- 2-line description -->
+    <text x="22" y="68" class="sans desc">Open-source project by miiidev.</text>
+    
+
+    <!-- Footer divider & metadata -->
+    <line x1="22" y1="106" x2="410" y2="106" stroke="#1B222D" stroke-width="1"/>
+
+    <!-- Language pill -->
+    <circle cx="27" cy="126" r="4" fill="#F1E05A"/>
+    <text x="38" y="130" class="mono meta">JavaScript</text>
+
+    <!-- Star badge -->
+    <g transform="translate(154, 115)">
+      <rect x="0" y="0" width="58" height="22" rx="6" fill="#161D28" stroke="#263040" stroke-width="1"/>
+      <path d="M12 6.2l1.45 2.94 3.25.47-2.35 2.29.55 3.23L12 13.6l-2.9 1.53.55-3.23-2.35-2.29 3.25-.47z" fill="#E3B341"/>
+      <text x="24" y="15" class="mono star-txt">0</text>
+    </g>
+
+    <!-- Updated date -->
+    <text x="410" y="130" text-anchor="end" class="mono meta">Dec 27, 2026</text>
+  </g>
+</svg>

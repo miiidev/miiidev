@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 58" width="284" height="58" role="img" aria-label="X / Twitter — @MiiTryCodeStuff">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .lbl { font-size: 12.5px; font-weight: 700; fill: #0F172A; }
+      .hdl { font-size: 11px; font-weight: 500; fill: #475569; }
+      .arr { font-size: 13px; font-weight: 600; fill: #64748B; }
+      .s-in { opacity: 0; animation: sIn 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.08s forwards; }
+      @keyframes sIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+  </defs>
+
+  <g class="s-in">
+    <rect x="0.5" y="0.5" width="283" height="57" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="12" y="13" width="32" height="32" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <g transform="translate(18, 18)">
+      <path d="M14.24 4h2.46l-5.38 6.15L17.65 18h-4.96l-3.88-5.08L4.37 18H1.9l5.75-6.57L1.58 4h5.08l3.51 4.64L14.24 4zm-.86 12.6h1.36L5.92 5.33H4.46l8.92 11.27z" fill="#0F172A"/>
+    </g>
+    <text x="56" y="26" class="sans lbl">X / Twitter</text>
+    <text x="56" y="43" class="mono hdl">@MiiTryCodeStuff</text>
+    <circle cx="262" cy="29" r="3" fill="#58A6FF" opacity="0.85">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
