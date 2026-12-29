@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 236" width="880" height="236" role="img" aria-label="Activity Pulse and Language Breakdown">
+  <defs>
+    <linearGradient id="spark-fill-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="bar-clip-light">
+      <rect x="524" y="70" width="332" height="10" rx="5"/>
+    </clipPath>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .kicker { font-size: 11px; font-weight: 700; fill: #64748B; letter-spacing: 1px; }
+      .metric { font-size: 12px; font-weight: 600; fill: #0F172A; }
+      .muted { font-size: 12px; font-weight: 400; fill: #475569; }
+      .repo-accent { font-size: 12px; font-weight: 600; fill: #2563EB; }
+      .lang-name { font-size: 12.5px; font-weight: 500; fill: #0F172A; }
+      .lang-pct { font-size: 11.5px; font-weight: 500; fill: #475569; }
+      .spark-line {
+        stroke-dasharray: 1200;
+        stroke-dashoffset: 1200;
+        animation: drawLine 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      @keyframes drawLine {
+        to { stroke-dashoffset: 0; }
+      }
+      .spark-area {
+        opacity: 0;
+        animation: fadeIn 0.9s ease 0.55s forwards;
+      }
+      .fade-in {
+        opacity: 0;
+        animation: fadeIn 0.6s ease forwards;
+      }
+      @keyframes fadeIn {
+        to { opacity: 1; }
+      }
+      .bar-seg {
+        transform-box: fill-box;
+        transform-origin: left center;
+        transform: scaleX(0);
+        animation: growBar 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+      @keyframes growBar {
+        to { transform: scaleX(1); }
+      }
+      .live-pulse {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: livePulse 2.4s ease-out infinite;
+      }
+      @keyframes livePulse {
+        0% { transform: scale(1); opacity: 0.7; }
+        75%, 100% { transform: scale(2.8); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- LEFT BENTO TILE: 30-Day Activity Sparkline -->
+  <rect x="0.5" y="0.5" width="485" height="235" rx="16" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="24" y="34" class="mono kicker">ACTIVITY PULSE · 30D</text>
+  <rect x="366" y="19" width="96" height="22" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="414" y="34" text-anchor="middle" class="mono metric">100 events</text>
+
+  <!-- Subtle horizontal guides -->
+  <line x1="24" y1="74" x2="462" y2="74" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="24" y1="112" x2="462" y2="112" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="24" y1="158" x2="462" y2="158" stroke="#EDF2F7" stroke-width="1"/>
+
+  <!-- Sparkline area & stroke -->
+  <path d="M 24 156 C 31.55 156, 31.55 156, 39.1 156 C 46.66 156, 46.66 156, 54.21 156 C 61.76 156, 61.76 108.52, 69.31 108.52 C 76.86 108.52, 76.86 119.48, 84.41 119.48 C 91.97 119.48, 91.97 145.04, 99.52 145.04 C 107.07 145.04, 107.07 130.43, 114.62 130.43 C 122.17 130.43, 122.17 156, 129.72 156 C 137.28 156, 137.28 123.13, 144.83 123.13 C 152.38 123.13, 152.38 156, 159.93 156 C 167.48 156, 167.48 156, 175.03 156 C 182.58 156, 182.58 152.35, 190.14 152.35 C 197.69 152.35, 197.69 156, 205.24 156 C 212.79 156, 212.79 145.04, 220.34 145.04 C 227.89 145.04, 227.89 126.78, 235.45 126.78 C 243 126.78, 243 145.04, 250.55 145.04 C 258.11 145.04, 258.11 156, 265.66 156 C 273.21 156, 273.21 145.04, 280.76 145.04 C 288.31 145.04, 288.31 130.43, 295.86 130.43 C 303.42 130.43, 303.42 145.04, 310.97 145.04 C 318.52 145.04, 318.52 152.35, 326.07 152.35 C 333.62 152.35, 333.62 156, 341.17 156 C 348.73 156, 348.73 156, 356.28 156 C 363.83 156, 363.83 156, 371.38 156 C 378.93 156, 378.93 156, 386.48 156 C 394.03 156, 394.03 156, 401.59 156 C 409.14 156, 409.14 145.04, 416.69 145.04 C 424.24 145.04, 424.24 72, 431.79 72 C 439.35 72, 439.35 145.04, 446.9 145.04 C 454.45 145.04, 454.45 156, 462 156 L 462 158 L 24 158 Z" fill="url(#spark-fill-light)" class="spark-area"/>
+  <path d="M 24 156 C 31.55 156, 31.55 156, 39.1 156 C 46.66 156, 46.66 156, 54.21 156 C 61.76 156, 61.76 108.52, 69.31 108.52 C 76.86 108.52, 76.86 119.48, 84.41 119.48 C 91.97 119.48, 91.97 145.04, 99.52 145.04 C 107.07 145.04, 107.07 130.43, 114.62 130.43 C 122.17 130.43, 122.17 156, 129.72 156 C 137.28 156, 137.28 123.13, 144.83 123.13 C 152.38 123.13, 152.38 156, 159.93 156 C 167.48 156, 167.48 156, 175.03 156 C 182.58 156, 182.58 152.35, 190.14 152.35 C 197.69 152.35, 197.69 156, 205.24 156 C 212.79 156, 212.79 145.04, 220.34 145.04 C 227.89 145.04, 227.89 126.78, 235.45 126.78 C 243 126.78, 243 145.04, 250.55 145.04 C 258.11 145.04, 258.11 156, 265.66 156 C 273.21 156, 273.21 145.04, 280.76 145.04 C 288.31 145.04, 288.31 130.43, 295.86 130.43 C 303.42 130.43, 303.42 145.04, 310.97 145.04 C 318.52 145.04, 318.52 152.35, 326.07 152.35 C 333.62 152.35, 333.62 156, 341.17 156 C 348.73 156, 348.73 156, 356.28 156 C 363.83 156, 363.83 156, 371.38 156 C 378.93 156, 378.93 156, 386.48 156 C 394.03 156, 394.03 156, 401.59 156 C 409.14 156, 409.14 145.04, 416.69 145.04 C 424.24 145.04, 424.24 72, 431.79 72 C 439.35 72, 439.35 145.04, 446.9 145.04 C 454.45 145.04, 454.45 156, 462 156" fill="none" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="spark-line"/>
+
+  <!-- Live endpoint dot -->
+  <circle cx="462" cy="156" r="4" fill="#2563EB" class="live-pulse"/>
+  <circle cx="462" cy="156" r="3.5" fill="#2563EB" stroke="#F8FAFC" stroke-width="1.5"/>
+
+  <!-- Left Tile Footer -->
+  <line x1="24" y1="184" x2="462" y2="184" stroke="#EDF2F7" stroke-width="1"/>
+  <text x="24" y="210" class="sans muted">Latest push:</text>
+  <text x="102" y="210" class="mono repo-accent">win-scene</text>
+  <text x="462" y="210" text-anchor="end" class="mono muted">1d ago</text>
+
+  <!-- RIGHT BENTO TILE: Language Breakdown -->
+  <rect x="500.5" y="0.5" width="379" height="235" rx="16" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="524" y="34" class="mono kicker">LANGUAGE MIX</text>
+  <text x="856" y="34" text-anchor="end" class="mono muted">36 repos</text>
+
+  <!-- Segmented animated progress bar -->
+  <rect x="524" y="70" width="332" height="10" rx="5" fill="#E2E8F0"/>
+  <g clip-path="url(#bar-clip-light)">
+      <rect x="524" y="70" width="143" height="10" fill="#F1E05A" class="bar-seg" style="animation-delay: 0.12s"/>
+      <rect x="667" y="70" width="143" height="10" fill="#3178C6" class="bar-seg" style="animation-delay: 0.18s"/>
+      <rect x="810" y="70" width="37" height="10" fill="#DEA584" class="bar-seg" style="animation-delay: 0.24s"/>
+      <rect x="847" y="70" width="4" height="10" fill="#563D7C" class="bar-seg" style="animation-delay: 0.30s"/>
+      <rect x="851" y="70" width="4" height="10" fill="#3572A5" class="bar-seg" style="animation-delay: 0.36s"/>
+      <rect x="855" y="70" width="4" height="10" fill="#FF5A03" class="bar-seg" style="animation-delay: 0.42s"/>
+  </g>
+
+  <!-- Language Legend -->
+  
+    <g class="fade-in" style="animation-delay: 0.22s">
+      <circle cx="529" cy="102" r="4" fill="#F1E05A"/>
+      <text x="540" y="106" class="sans lang-name">JavaScript</text>
+      <text x="684" y="106" text-anchor="end" class="mono lang-pct">43%</text>
+    </g>
+    <g class="fade-in" style="animation-delay: 0.27s">
+      <circle cx="701" cy="102" r="4" fill="#3178C6"/>
+      <text x="712" y="106" class="sans lang-name">TypeScript</text>
+      <text x="856" y="106" text-anchor="end" class="mono lang-pct">43%</text>
+    </g>
+    <g class="fade-in" style="animation-delay: 0.32s">
+      <circle cx="529" cy="128" r="4" fill="#DEA584"/>
+      <text x="540" y="132" class="sans lang-name">Rust</text>
+      <text x="684" y="132" text-anchor="end" class="mono lang-pct">11%</text>
+    </g>
+    <g class="fade-in" style="animation-delay: 0.37s">
+      <circle cx="701" cy="128" r="4" fill="#563D7C"/>
+      <text x="712" y="132" class="sans lang-name">CSS</text>
+      <text x="856" y="132" text-anchor="end" class="mono lang-pct">1%</text>
+    </g>
+    <g class="fade-in" style="animation-delay: 0.42s">
+      <circle cx="529" cy="154" r="4" fill="#3572A5"/>
+      <text x="540" y="158" class="sans lang-name">Python</text>
+      <text x="684" y="158" text-anchor="end" class="mono lang-pct">1%</text>
+    </g>
+    <g class="fade-in" style="animation-delay: 0.47s">
+      <circle cx="701" cy="154" r="4" fill="#FF5A03"/>
+      <text x="712" y="158" class="sans lang-name">Astro</text>
+      <text x="856" y="158" text-anchor="end" class="mono lang-pct">1%</text>
+    </g>
+
+  <!-- Right Tile Footer -->
+  <line x1="524" y1="184" x2="856" y2="184" stroke="#EDF2F7" stroke-width="1"/>
+  <text x="524" y="210" class="sans muted">Systems Tooling · AI/ML · Web Engineering</text>
+</svg>

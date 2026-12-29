@@ -1,23 +1,80 @@
-# 💫 About Me:
-🔭 I’m currently working on rikugan, a deepfake classifier<br>🌱 I’m currently learning PyTorch<br>⚡ Fun fact:<br>I just finished studying at Centre for Foundation Studies, IIUM and enrolled in Foundation for Computer Science
+<div align="center">
 
+<!-- Animated Bento / Linear Hero Banner -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-dark.svg" alt="Ahmad Syahmi — @miiidev" width="100%" />
+</picture>
 
-## 🌐 Socials:
-[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@miiicodestuff) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/MiiTryCodeStuff) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ahmad.syahmi3211@gmail.com) 
+<br />
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat&logo=render&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=flat&logo=nVIDIA&logoColor=green) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white)
+<!-- Dynamic Bento Grid: 30-Day Activity Pulse + Language Mix -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg" />
+  <img src="./assets/bento-dark.svg" alt="Activity Pulse and Language Breakdown" width="100%" />
+</picture>
 
-# 📊 GitHub Stats:
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=miiidev&show_icons=true&theme=github_dark">
-  <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=miiidev&theme=github_dark">
+<br />
+
+<p>
+  <a href="https://x.com/MiiTryCodeStuff">X / Twitter</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://tiktok.com/@miiicodestuff">TikTok</a>
+  &nbsp;&middot;&nbsp;
+  <a href="mailto:ahmad.syahmi3211@gmail.com">Email</a>
 </p>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=miiidev&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=miiidev&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Highlighted Projects
+
+<!-- AUTO:PROJECTS:START -->
+| Repository | Description | Language | Stars | Updated |
+| :--- | :--- | :--- | :---: | :---: |
+| **[ChromaDeck](https://github.com/miiidev/ChromaDeck)** | Per-monitor display color profile manager for Windows. | `Rust` | ★ 4 | Dec 19, 2026 |
+| **[win-scene](https://github.com/miiidev/win-scene)** | A Windows 11 desktop rebuilt in code with Remotion + TypeScript. Ship crisp 4… | `TypeScript` | ★ 1 | Dec 27, 2026 |
+| **[freemaxxing](https://github.com/miiidev/freemaxxing)** | A local, OpenAI-compatible AI proxy that pools free-tier models across OpenRo… | `TypeScript` | ★ 1 | Sep 5, 2026 |
+| **[synqronize](https://github.com/miiidev/synqronize)** | No description provided. | `JavaScript` | ★ 0 | Dec 27, 2026 |
+<!-- AUTO:PROJECTS:END -->
+
+---
+
+### Core Stack
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,rust,py,js,cpp,pytorch,fastapi,astro,mysql,mongodb,firebase,git,vercel&perline=13&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,rust,py,js,cpp,pytorch,fastapi,astro,mysql,mongodb,firebase,git,vercel&perline=13&theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts,rust,py,js,cpp,pytorch,fastapi,astro,mysql,mongodb,firebase,git,vercel&perline=13&theme=dark" alt="Core Tech Stack" />
+  </picture>
+</div>
+
+---
+
+### Currently Exploring
+
+<!-- AUTO:EXPLORING:START -->
+- **[ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** `JavaScript` · ★ 20,758 — Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and m…
+- **[ShmortGuac/neko-moodle](https://github.com/ShmortGuac/neko-moodle)** `JavaScript` · ★ 7 — NEKO is a Moodle Client for desktops with supports for themes and customizability.
+- **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** · ★ 148,278 — A collection of DESIGN.md files analysis by popular brand design systems. Drop one into you…
+<!-- AUTO:EXPLORING:END -->
+
+<br />
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" alt="" width="100%" />
+</picture>
+
+<!-- AUTO:UPDATED:START -->
+<sub>Auto-updated 2026-12-29 09:14 UTC via GitHub Actions</sub>
+<!-- AUTO:UPDATED:END -->
+
+</div>
