@@ -58,9 +58,9 @@
 ### Currently Exploring
 
 <!-- AUTO:EXPLORING:START -->
-- **[ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** `JavaScript` · ★ 20,758 — Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and m…
+- **[ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** `JavaScript` · ★ 20,760 — Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and m…
 - **[ShmortGuac/neko-moodle](https://github.com/ShmortGuac/neko-moodle)** `JavaScript` · ★ 7 — NEKO is a Moodle Client for desktops with supports for themes and customizability.
-- **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** · ★ 148,278 — A collection of DESIGN.md files analysis by popular brand design systems. Drop one into you…
+- **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** · ★ 148,284 — A collection of DESIGN.md files analysis by popular brand design systems. Drop one into you…
 <!-- AUTO:EXPLORING:END -->
 
 <br />
@@ -74,7 +74,7 @@
 </picture>
 
 <!-- AUTO:UPDATED:START -->
-<sub>Auto-updated 2026-12-29 09:14 UTC via GitHub Actions</sub>
+<sub>Auto-updated 2026-12-29 09:21 UTC via GitHub Actions</sub>
 <!-- AUTO:UPDATED:END -->
 
 </div>
