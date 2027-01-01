@@ -34,7 +34,7 @@
     <g transform="translate(758, 24)">
       <rect x="0" y="0" width="76" height="24" rx="7" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
       <path d="M13 7.2l1.45 2.94 3.25.47-2.35 2.29.55 3.23L13 14.6l-2.9 1.53.55-3.23-2.35-2.29 3.25-.47z" fill="#D97706"/>
-      <text x="26" y="16" class="mono star-txt">21k</text>
+      <text x="26" y="16" class="mono star-txt">22k</text>
     </g>
 
     <text x="860" y="41" text-anchor="end" class="sans arrow">↗</text>
